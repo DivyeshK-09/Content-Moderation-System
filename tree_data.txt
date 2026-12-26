@@ -1,0 +1,20 @@
+data
+├── nudity  [110612 entries exceeds filelimit, not opening dir]
+├── safe  [1029320 entries exceeds filelimit, not opening dir]
+├── UCF_Crime
+│   ├── Abuse
+│   ├── Arrest
+│   ├── Arson
+│   ├── Assault
+│   ├── Burglary
+│   ├── Explosion
+│   ├── Fighting
+│   ├── RoadAccidents
+│   ├── Robbery
+│   ├── Shooting
+│   ├── Shoplifting
+│   ├── Stealing
+│   └── Vandalism
+└── violence  [1000 entries exceeds filelimit, not opening dir]
+
+18 directories, 0 files

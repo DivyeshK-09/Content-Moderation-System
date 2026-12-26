@@ -1,0 +1,10 @@
+# IMPORTANT: Install PyTorch with CUDA FIRST before running pip install -r requirements.txt
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+flask
+flask-cors
+Pillow
+opencv-python
+yt-dlp[default]
+scikit-learn
+numpy

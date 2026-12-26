@@ -1,0 +1,26 @@
+.
+├── app.py
+├── attention.py
+├── dataset.py
+├── dataset_summary.txt
+├── frame_extractor.py
+├── index.html
+├── loss.py
+├── model.py
+├── requirements.txt
+├── Resources
+│   ├── AD_ppt.py
+│   ├── datasetdownload.py
+│   ├── ppt.py
+│   ├── struct.txt
+│   └── Update.txt
+├── safe_sample.txt
+├── struct.txt
+├── struct.zip
+├── train.py
+├── tree.txt
+├── videoClassify.py
+├── violence_sample.txt
+└── weights_sizes.txt
+
+2 directories, 22 files
